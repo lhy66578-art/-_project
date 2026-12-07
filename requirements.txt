@@ -1,2 +1,9 @@
-streamlit>=1.37
+streamlit
+folium
+streamlit-folium
 pandas
+numpy
+requests
+plotly
+matplotlib
+openpyxl
